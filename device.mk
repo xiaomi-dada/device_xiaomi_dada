@@ -8,7 +8,9 @@ $(call inherit-product, device/xiaomi/sm8750-common/common.mk)
 
 # Camera
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/permissions/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-miuicamera.xml
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-miuicamera.xml \
+    $(LOCAL_PATH)/configs/permissions/default-permissions-miuiscanner.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-miuiscanner.xml \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-miuiscanner.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-miuiscanner.xml
 
 PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.misys.common-service.xiaomi

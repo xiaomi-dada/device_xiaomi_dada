@@ -268,6 +268,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libimage_io.so', 'libimage_io_prebuilt.so'),
     'product/priv-app/MiuiCamera/MiuiCamera.apk': blob_fixup()
         .apktool_patch('blob-patches/MiuiCamera'),
+    'product/priv-app/MiuiScanner/MiuiScanner.apk': blob_fixup()
+        .apktool_patch('blob-patches/MiuiScanner'),
     'vendor/lib64/libcameraopt.so': blob_fixup()
         .add_needed('libprocessgroup_shim.so'),
     'vendor/lib64/libultrahdr_prebuilt.so': blob_fixup()

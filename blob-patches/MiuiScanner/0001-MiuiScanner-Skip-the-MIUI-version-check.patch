@@ -1,0 +1,27 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Iscle <albertiscle9@gmail.com>
+Date: Sun, 6 Dec 2026 15:06:42 +0100
+Subject: [PATCH] MiuiScanner: Skip the MIUI version check
+
+Scanner refuses to scan, asking to update the system, unless
+ro.miui.ui.version.name says MIUI 8 or newer. Setting that property
+would make every app treat the ROM as MIUI, so let the check pass.
+---
+ smali/com/xiaomi/scanner/util/AppUtil.smali | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/smali/com/xiaomi/scanner/util/AppUtil.smali b/smali/com/xiaomi/scanner/util/AppUtil.smali
+index 198f11f..a455e6c 100644
+--- a/smali/com/xiaomi/scanner/util/AppUtil.smali
++++ b/smali/com/xiaomi/scanner/util/AppUtil.smali
+@@ -1331,6 +1331,10 @@
+ .method public static isRightVersion()Z
+     .locals 8
+ 
++    const/4 v0, 0x1
++
++    return v0
++
+     const/4 v0, 0x0
+ 
+     :try_start_0
