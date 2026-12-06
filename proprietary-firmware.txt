@@ -1,0 +1,41 @@
+# All unpinned firmware below are extracted from dada_eea_global OS4.0.8.0.XOCEUXM
+#
+# The bootloader and modem images are the same code in every region (only
+# their build stamps differ), and the modem carries every region's carrier
+# and RF configurations, so these suit phones from any region.
+#
+# countrycode is left out on purpose: it records the region the phone was
+# sold in, which must stay as it is.
+
+abl.img;AB
+aop.img;AB
+aop_config.img;AB
+bluetooth.img;AB
+cpucp.img;AB
+cpucp_dtb.img;AB
+devcfg.img;AB
+dsp.img;AB
+featenabler.img;AB
+hyp.img;AB
+idmanager.img;AB
+imagefv.img;AB
+keymaster.img;AB
+modem.img;AB
+modemfirmware.img;AB
+multiimgoem.img;AB
+multiimgqti.img;AB
+pdp.img;AB
+pdp_cdb.img;AB
+pvmfw.img;AB
+qupfw.img;AB
+shrm.img;AB
+soccp_dcd.img;AB
+soccp_debug.img;AB
+spuservice.img;AB
+tz.img;AB
+uefi.img;AB
+uefisecapp.img;AB
+vm-bootsys.img;AB
+xbl.img;AB
+xbl_config.img;AB
+xbl_ramdump.img;AB
