@@ -8,30 +8,44 @@ default request templates and the session parameters. The camera
 provider reads it to tell the Xiaomi camera apart from other apps and
 enables its own processing only for it.
 ---
- smali_classes3/J9/b.smali                     |  2 +
+ smali_classes3/wa/c0.smali                    |  2 +
+ smali_classes4/Vi/b.smali                     |  2 +
  .../android/camera/compat/ClientName.smali    | 62 +++++++++++++++++++
  .../mivi/qcom/MockCameraImageReceiver.smali   |  2 +
- 3 files changed, 66 insertions(+)
- create mode 100644 smali_classes5/com/android/camera/compat/ClientName.smali
+ 4 files changed, 68 insertions(+)
+ create mode 100644 smali_classes8/com/android/camera/compat/ClientName.smali
 
-diff --git a/smali_classes3/J9/b.smali b/smali_classes3/J9/b.smali
-index 3c1fe9c..a790237 100644
---- a/smali_classes3/J9/b.smali
-+++ b/smali_classes3/J9/b.smali
+diff --git a/smali_classes3/wa/c0.smali b/smali_classes3/wa/c0.smali
+index e8b1dd99..f67d13b4 100644
+--- a/smali_classes3/wa/c0.smali
++++ b/smali_classes3/wa/c0.smali
+@@ -77,6 +77,8 @@
+ 
+     invoke-static {p1}, LMw/m;->e(Ljava/lang/Object;)V
+ 
++    invoke-static {p1}, Lcom/android/camera/compat/ClientName;->apply(Landroid/hardware/camera2/CaptureRequest$Builder;)V
++
+     monitor-enter p2
+ 
+     :try_start_0
+diff --git a/smali_classes4/Vi/b.smali b/smali_classes4/Vi/b.smali
+index 106331a8..cb61316f 100644
+--- a/smali_classes4/Vi/b.smali
++++ b/smali_classes4/Vi/b.smali
 @@ -78,6 +78,8 @@
  
-     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+     invoke-static {p0, p1}, LMw/m;->g(Ljava/lang/Object;Ljava/lang/String;)V
  
 +    invoke-static {p0}, Lcom/android/camera/compat/ClientName;->apply(Landroid/hardware/camera2/CaptureRequest$Builder;)V
 +
      monitor-enter p2
  
      :try_start_0
-diff --git a/smali_classes5/com/android/camera/compat/ClientName.smali b/smali_classes5/com/android/camera/compat/ClientName.smali
+diff --git a/smali_classes8/com/android/camera/compat/ClientName.smali b/smali_classes8/com/android/camera/compat/ClientName.smali
 new file mode 100644
-index 0000000..f70774e
+index 00000000..f70774eb
 --- /dev/null
-+++ b/smali_classes5/com/android/camera/compat/ClientName.smali
++++ b/smali_classes8/com/android/camera/compat/ClientName.smali
 @@ -0,0 +1,62 @@
 +.class public final Lcom/android/camera/compat/ClientName;
 +.super Ljava/lang/Object;
@@ -95,11 +109,11 @@ index 0000000..f70774e
 +    :catch_0
 +    return-void
 +.end method
-diff --git a/smali_classes5/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali b/smali_classes5/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali
-index 6e69c3c..08bb5ae 100644
---- a/smali_classes5/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali
-+++ b/smali_classes5/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali
-@@ -2715,6 +2715,8 @@
+diff --git a/smali_classes8/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali b/smali_classes8/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali
+index 071a3ba0..dd86565c 100644
+--- a/smali_classes8/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali
++++ b/smali_classes8/com/xiaomi/camera/mivi/qcom/MockCameraImageReceiver.smali
+@@ -2564,6 +2564,8 @@
  
      move-result-object v2
  

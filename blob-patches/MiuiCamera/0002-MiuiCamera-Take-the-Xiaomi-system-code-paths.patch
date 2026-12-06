@@ -9,20 +9,20 @@ capture request keys, so it never sets the vendor tags the camera
 provider needs, such as the snapshot image name, and the full size
 photo is dropped.
 ---
- smali_classes6/Ig/H.smali | 37 +------------------------------------
+ smali_classes3/Ae/i.smali | 37 +------------------------------------
  1 file changed, 1 insertion(+), 36 deletions(-)
 
-diff --git a/smali_classes6/Ig/H.smali b/smali_classes6/Ig/H.smali
-index ef8e022..eced5d3 100644
---- a/smali_classes6/Ig/H.smali
-+++ b/smali_classes6/Ig/H.smali
-@@ -624,43 +624,8 @@
+diff --git a/smali_classes3/Ae/i.smali b/smali_classes3/Ae/i.smali
+index 43420180..acc8abea 100644
+--- a/smali_classes3/Ae/i.smali
++++ b/smali_classes3/Ae/i.smali
+@@ -182,43 +182,8 @@
  .end method
  
- .method public static p()Z
+ .method public static P0()Z
 -    .locals 2
 -
--    const-string v0, "ro.mi.os.version.code"
+-    const-string/jumbo v0, "ro.mi.os.version.code"
 -
 -    const-string v1, ""
 -
@@ -36,7 +36,7 @@ index ef8e022..eced5d3 100644
 -
 -    if-eqz v0, :cond_1
 -
--    const-string v0, "ro.miui.ui.version.code"
+-    const-string/jumbo v0, "ro.miui.ui.version.code"
 -
 -    invoke-static {v0, v1}, Lmiuix/core/util/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 -

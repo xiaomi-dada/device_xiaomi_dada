@@ -9,52 +9,67 @@ configuration in them and writes video tracks without a sample
 description. Keep the default Annex-B output, the writer adds the
 length prefixes itself.
 ---
- smali_classes4/Jb/g.smali | 32 --------------------------------
- 1 file changed, 32 deletions(-)
+ smali_classes10/Jr/f.smali | 47 --------------------------------------
+ 1 file changed, 47 deletions(-)
 
-diff --git a/smali_classes4/Jb/g.smali b/smali_classes4/Jb/g.smali
-index 8ab2b806..2cfa8ab7 100644
---- a/smali_classes4/Jb/g.smali
-+++ b/smali_classes4/Jb/g.smali
-@@ -709,38 +709,6 @@
+diff --git a/smali_classes10/Jr/f.smali b/smali_classes10/Jr/f.smali
+index a8ad4fea..40918b2c 100644
+--- a/smali_classes10/Jr/f.smali
++++ b/smali_classes10/Jr/f.smali
+@@ -796,53 +796,6 @@
  
-     invoke-static {v3, v7, v4}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+     invoke-static {v4, v7, v3}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
  
--    iget-object v4, v2, LJb/c;->e:LJb/r;
+-    iget-object v3, v2, LJr/b;->e:LJr/p;
 -
--    iget-boolean v7, v4, LJb/r;->y:Z
+-    iget-boolean v7, v3, LJr/p;->x:Z
 -
--    if-eqz v7, :cond_17
+-    if-eqz v7, :cond_1e
 -
--    iget v7, v4, LJb/r;->l:I
+-    iget v7, v3, LJr/p;->l:I
 -
 -    const/4 v10, 0x2
 -
--    if-ne v7, v10, :cond_17
+-    if-ne v7, v10, :cond_1e
 -
--    iget v4, v4, LJb/r;->g:I
+-    iget v3, v3, LJr/p;->g:I
 -
 -    const/4 v7, 0x7
 -
--    if-eq v4, v7, :cond_17
+-    if-eq v3, v7, :cond_1e
 -
--    const-string v4, "feature-nal-length-bitstream"
+-    sget-boolean v3, LZf/c;->k:Z
 -
--    invoke-virtual {v1, v4, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+-    if-eqz v3, :cond_1d
 -
--    const-string v4, "nal-length-in-bytes"
+-    const-string v3, "vendor.x.feature-nal-length-bitstream.value"
+-
+-    invoke-virtual {v1, v3, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+-
+-    goto :goto_9
+-
+-    :cond_1d
+-    sget-boolean v3, LZf/c;->j:Z
+-
+-    if-eqz v3, :cond_1e
+-
+-    const-string v3, "feature-nal-length-bitstream"
+-
+-    invoke-virtual {v1, v3, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+-
+-    const-string v3, "nal-length-in-bytes"
 -
 -    const/4 v5, 0x4
 -
--    invoke-virtual {v1, v4, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+-    invoke-virtual {v1, v3, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 -
--    const-string v4, "vendor.qti-ext-enc-nal-length-bs.num-bytes"
+-    const-string v3, "vendor.qti-ext-enc-nal-length-bs.num-bytes"
 -
--    invoke-virtual {v1, v4, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+-    invoke-virtual {v1, v3, v5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 -
-     :cond_17
-     sget-boolean v4, LI7/d;->j:Z
- 
+     :cond_1e
+     :goto_9
+     sget-boolean v3, LZf/c;->j:Z
 -- 
 2.56.0
 
