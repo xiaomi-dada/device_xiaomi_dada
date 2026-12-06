@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from dada_eea_global OS3.0.305.0.WOCEUXM.
+## are from dada_eea_global OS4.0.8.0.XOCEUXM.
 
 # ACDBs
 odm/etc/acdbdata/Fluence/Fluence_acdb_cal.acdb
@@ -153,7 +153,7 @@ odm/etc/camera/cameracustomize.json
 odm/etc/camera/cameradfx_config.json
 odm/etc/camera/cameraopt.json
 odm/etc/camera/cameraopt_perf.json
-odm/etc/camera/cameraopt_reclaim.json
+system_ext/etc/cameraopt_reclaim.json:odm/etc/camera/cameraopt_reclaim.json
 odm/etc/camera/camerascene.json
 odm/etc/camera/camxoverridesettings.txt
 odm/etc/camera/CFR_para_T_2x_V01.bin
@@ -1317,9 +1317,13 @@ odm/etc/camera/xiaomi/watermark/MiSans-Medium.ttf
 odm/etc/camera/xiaomi/watermark/MiSans-Regular.ttf
 odm/etc/camera/xiaomi/watermark/MiSansArabicVF.ttf
 odm/etc/camera/xiaomi/watermark/MiSansTibetanVF.ttf
+odm/etc/camera/xiaomi/watermark/MiSansVF.ttf
 odm/etc/camera/xiaomi/watermark/noise_logo.png
 odm/etc/camera/xiaomi/watermark/Noto-COLRv1-emojicompat.ttf
 odm/etc/camera/xiaomi/watermark/Oxanium-Medium.ttf
+odm/etc/camera/xiaomi/watermark/oxanium_bold.ttf
+odm/etc/camera/xiaomi/watermark/oxanium_medium.ttf
+odm/etc/camera/xiaomi/watermark/oxanium_regular.ttf
 odm/etc/camera/xiaomiSceneDetection.xml
 odm/etc/camera/xiaomismartaeconfig.json
 odm/etc/camera/xmi_slmt_4x_1080p.dlc
@@ -1788,6 +1792,7 @@ odm/lib64/camera/plugins/com.xiaomi.plugin.swjpegencode.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.tsskinbeautifier.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.videofilter.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.watermark.so
+odm/lib64/camera/plugins/com.xiaomi.plugin.watermarkV2.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.yuv2Heic.so
 odm/lib64/camera/qfdserviceconfig.bin
 odm/lib64/camera/zsl/com.xiaomi.zsl.aihighlight.so
@@ -2034,6 +2039,7 @@ odm/lib64/libopencv.so
 odm/lib64/libopencv3a.so
 odm/lib64/libopestriping.so
 odm/lib64/libPanShotPostProcess.so
+odm/lib64/libpendant_wrapper.so
 odm/lib64/libportrait_repair_qnn.so
 odm/lib64/libpostprocinfo.so
 odm/lib64/libproj_qmot_tracker.so
@@ -2114,10 +2120,7 @@ vendor/lib64/libjpegdecoder.so:vendor/lib64/libjpegdecoder_prebuilt.so;FIX_SONAM
 vendor/lib64/libjpegencoder.so:vendor/lib64/libjpegencoder_prebuilt.so;FIX_SONAME
 vendor/lib64/libkcl_a730.so
 vendor/lib64/libopencv_core.so
-vendor/lib64/libopencv_core_se.so
 vendor/lib64/libopencv_imgproc.so
-vendor/lib64/libopencv_imgproc_se.so
-vendor/lib64/libSEGModel.so
 vendor/lib64/libultrahdr.so:vendor/lib64/libultrahdr_prebuilt.so;FIX_SONAME
 vendor/lib64/vendor.qti.hardware.camera.offlinecamera-V2-ndk.so:vendor/lib64/vendor.qti.hardware.camera.offlinecamera-V2-ndk_prebuilt.so;FIX_SONAME
 vendor/lib64/vendor.xiaomi.hardware.aon-V1-ndk.so

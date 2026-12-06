@@ -35,8 +35,8 @@ PRODUCT_SYSTEM_NAME := dada_eea
 PRODUCT_SYSTEM_DEVICE := dada
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="dada_eea-user 15 AQ3A.250226.002 OS3.0.305.0.WOCEUXM release-keys" \
-    BuildFingerprint=Xiaomi/dada_eea/dada:15/AQ3A.250226.002/OS3.0.305.0.WOCEUXM:user/release-keys \
+    BuildDesc="dada_eea-user 17 CP2A.260605.016 OS4.0.8.0.XOCEUXM release-keys" \
+    BuildFingerprint=Xiaomi/dada_eea/dada:17/CP2A.260605.016/OS4.0.8.0.XOCEUXM:user/release-keys \
     DeviceName=$(PRODUCT_SYSTEM_DEVICE) \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
