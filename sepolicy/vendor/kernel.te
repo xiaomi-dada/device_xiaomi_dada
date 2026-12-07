@@ -1,0 +1,2 @@
+# The loop driver reads the China-market modem firmware image from a kernel thread
+allow kernel vendor_modem_firmware_cn_file:file read;

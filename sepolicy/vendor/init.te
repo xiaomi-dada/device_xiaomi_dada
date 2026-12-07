@@ -1,0 +1,2 @@
+# China-market modem firmware, loop-mounted over /vendor/modem_firmware
+allow init vendor_modem_firmware_cn_file:file r_file_perms;

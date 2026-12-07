@@ -20,6 +20,13 @@ on fs
     mkdir /mnt/vendor/persist/mitee 0775 root system
     mkdir /mnt/vendor/persist/mitee/data 0775 root system
 
+on post-fs && property:ro.boot.hwc=CN
+    # China-market phones have a different RF transceiver, which only the
+    # China build of the modem firmware drives. The modemfirmware partition
+    # holds the Global/EEA build, so mount the China one over it, with the
+    # partition's options, before pm-service boots the modem.
+    mount vfat loop@/vendor/firmware/modemfirmware-cn.img /vendor/modem_firmware ro shortname=lower,uid=1000,gid=1000,dmask=227,fmask=337,context=u:object_r:firmware_file:s0
+
 on firmware_mounts_complete
     # MiTEE, Xiaomi's TEE, runs in a virtual machine that tee-supplicant
     # starts and then serves storage for

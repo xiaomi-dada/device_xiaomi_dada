@@ -1,8 +1,11 @@
 # All unpinned firmware below are extracted from dada_eea_global OS4.0.8.0.XOCEUXM
 #
-# The bootloader and modem images are the same code in every region (only
-# their build stamps differ), and the modem carries every region's carrier
-# and RF configurations, so these suit phones from any region.
+# The bootloader, TrustZone and DSP images are the same code in every region
+# (only their build stamps differ), and the modem carries every region's
+# carrier and RF configurations, so these suit phones from any region.
+# The exception is modemfirmware, the modem's code: China-market hardware has
+# a different RF transceiver, which only the China build drives. China phones
+# mount that build over this one at boot (see init.dada.rc).
 #
 # countrycode is left out on purpose: it records the region the phone was
 # sold in, which must stay as it is.

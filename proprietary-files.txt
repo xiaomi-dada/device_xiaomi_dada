@@ -2184,6 +2184,9 @@ odm/mitee/ta/a13339be-7082-4d2d-bf83a53e4687a635.ta
 odm/mitee/ta/a3ba6512-6e0e-4065-93165e4a7d04ca08.ta
 vendor/lib64/libsi.so
 
+# Modem firmware for China-market hardware (ro.boot.hwc=CN), the modemfirmware partition image - from dada OS4.0.5.0.XOCCNXM
+vendor/firmware/modemfirmware-cn.img|2150e489468d7010b4dd3d5c49369da925f00173
+
 # NFC
 odm/etc/libnfc-hal-st.conf
 odm/etc/libnfc-nci.conf

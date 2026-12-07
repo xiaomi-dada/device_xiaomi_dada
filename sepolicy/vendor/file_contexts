@@ -9,6 +9,9 @@
 /data/vendor/mitee(/.*)?                                     u:object_r:mitee_data_file:s0
 /mnt/vendor/persist/mitee(/.*)?                              u:object_r:mitee_persist_file:s0
 
+# Modem firmware for China-market hardware
+/vendor/firmware/modemfirmware-cn\.img                       u:object_r:vendor_modem_firmware_cn_file:s0
+
 # PowerShare
 /vendor/bin/hw/vendor\.lineage\.powershare-service\.xiaomi    u:object_r:hal_lineage_powershare_default_exec:s0
 
